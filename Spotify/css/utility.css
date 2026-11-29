@@ -1,0 +1,18 @@
+.border{
+    /* border: 2px solid red; */
+    margin: 5px;
+    border-radius: 15px;
+    margin-left: 6px;
+}
+
+.flex{
+    display: flex;
+}
+
+.align_item{
+    align-items: center;
+}
+
+.justify_content{
+    justify-content: center;
+}
